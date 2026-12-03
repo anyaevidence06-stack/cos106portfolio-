@@ -118,7 +118,7 @@ document.addEventListener( "DOMContentLoaded", () =>
             }
 
             // Successful form handling validation logic
-            formFeedback.textContent = "Transmission Confirmed. Data packet successfully routed.";
+            formFeedback.textContent = "Input looks good! This demo form doesn't send messages yet. Please contact me on LinkedIn.";
             formFeedback.style.color = "#ff007f";
 
             contactForm.reset();
