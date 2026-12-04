@@ -537,6 +537,11 @@ footer {
     /* Pops colors instantly on cursor hover */
 }
 
+/* A card with a single screenshot uses the full width */
+.card-multi-image-wrap img:only-of-type {
+    width: 100% !important;
+}
+
 /* Premium Refined Currently Building Staging Layer */
 .currently-building-section {
     margin-top: 6rem;
